@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://i.postimg.cc/9fqYVvxh/logo.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <aside class="sidebar " data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                </figure>
+
+                <div class="info-content">
+                    <h1 class="name" title="Aayush">Aayush Sharma</h1>
+                    <p class="title">Web Developer</p>
+                </div>
+
+                <button class="info-more-btn" data-sidebar-btn>
+                    <span>Show Contacts</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info-more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+                            <a href="mailto:aayush.istj06@gmail.com" class="contact-link">aayush.istj06@gmail.com</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+                            <a href="tel:+91 9873362201" class="contact-link">+91 9873362201</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Birthday</p>
+                            <time datetime="2006-04-25">April 25, 2006</time>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+                            <a href="https://maps.app.goo.gl/921k6ZGm1MDnh8Mq9" target="_blank">
+                            <address>Royal Apartment, J92R+4WF, Block A, Sector 68, Noida, Uttar Pradesh 201301.</address>
+                            </a>
+                        </div>
+                    </li>
+
+                    <!-- LinkedIn added here -->
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">LinkedIn</p>
+                            <a href="https://www.linkedin.com/in/aayush-sharma-569081353" target="_blank" class="contact-link">linkedin.com/in/aayush-sharma</a>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
+                </ul>
+            </nav>
+
+            <article class="about active" data-page="about">
+                <header>
+                    <h2 class="h2 article-title">About me</h2>
+                </header>
+
+                <section class="about-text">
+                    <p>I am Aayush Sharma, an aspiring full stack web developer and a dedicated student currently pursuing a Bachelor of Computer Applications (BCA) at Maharishi University of Information Technology. I am a fast-paced and creative developer with a strong foundation in HTML, CSS, JavaScript, and UI/UX design using tools like Figma. I specialize in creating visually appealing, user-friendly websites that align with client goals and modern design standards. My passion for technology and problem-solving drives me to continuously expand my skill set, including back-end fundamentals and database operations, with the aim of building scalable, dynamic web applications.</p> 
+                    <p>My journey in web development is guided by curiosity and a commitment to continuous improvement. I have worked on a variety of academic and personal projects, including interactive games, course selection platforms, and responsive websites. These experiences have helped me deepen my understanding of design principles, usability, and functionality in real-world applications.</p> 
+                    <p>Beyond technical skills, I value clean code practices, collaboration, and the practical application of software engineering concepts. I actively seek opportunities to grow through hackathons, online learning, and hands-on experimentation. With every project, my goal is to not only enhance my technical abilities but also contribute impactful, user-centered solutions. As I continue to evolve as a developer, I look forward to exploring emerging technologies, working with creative teams, and building digital products that truly make a difference.</p>
+                </section>
+
+                <section class="service">
+                    <h3 class="h3 service-title">What I'm Doing</h3>
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/4389jZkP/icon-design.png" alt="icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">UI/UX Design</h4>
+                                <p class="service-item-text">
+                                    Designing clean, modern, and user-centric interfaces using Figma, with a strong focus on usability and visual appeal.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Frontend Development</h4>
+                                <p class="service-item-text">
+                                    Building responsive and interactive websites using HTML, CSS, JavaScript and learning Modern Frameworks for dynamic user experiences.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Backend Fundamentals</h4>
+                                <p class="service-item-text">
+                                    Learning and trying to implementing backend logic and database operations to create functional, full stack web applications.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/3N3bJ4Vc/icon-creative.png" alt="icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Project Prototyping</h4>
+                                <p class="service-item-text">
+                                    Working on academic and personal projects to prototype ideas and develop real-world solutions through experimentation and creativity.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+            
+            <article class="resume " data-page="resume">
+                <header>
+                    <h2 class="h2 article-title">Resume</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+                        <h3 class="h3">Education</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Maharishi University of Information Technology</h4>
+                            <span>2023 – 2026 (Expected)</span>
+                            <p class="timeline-text">Bachelor of Computer Applications (BCA)</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">D.S.R. Modern School</h4>
+                            <span>2021 – 2023</span>
+                            <p class="timeline-text">Senior Secondary (12th)</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">D.S.R. Modern School</h4>
+                            <span>2021</span>
+                            <p class="timeline-text">Secondary (10th)</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
+                        <h3 class="h3">Internship Training</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">NASSCOM Foundation in collaboration with Capgemini</h4>
+                            <span>July 2025 – Present</span>
+                            <p class="timeline-text">AI-Data Science Training</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="skill">
+                    <h3 class="h3 skills-title">My Skills</h3>
+
+                    <ul class="skills-list content-card">
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">HTML</h5>
+                                <data value="85">85%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">CSS</h5>
+                                <data value="80">80%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">JavaScript</h5>
+                                <data value="75">75%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Python</h5>
+                                <data value="65">65%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 65%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Java</h5>
+                                <data value="50">50%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 50%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="content-card" style="margin-top: 20px; padding: 20px;">
+                        <h4 class="h4" style="margin-bottom: 15px; color: var(--light-gray);">Tools & Technologies</h4>
+                        <div class="tools-list" style="color: var(--light-gray); font-size: var(--fs6); display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                            <div>VS Code</div>
+                            <div>Jupyter Notebook</div>
+                            <div>Code Blocks</div>
+                            <div>Google Colab</div>
+                            <div>Figma (Basic)</div>
+                            <div>Tailwind CSS</div>
+                            <div>Bootstrap</div>
+                            <div>Swiper.js</div>
+                            <div>MySQL (Basic)</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="code-slash-outline"></ion-icon></div>
+                        <h3 class="h3">Projects</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Personal Portfolio Website</h4>
+                            <p class="timeline-text">Designed and developed a personal portfolio site using HTML, CSS, and JavaScript to showcase skills, projects, and contact details.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">DivineMurtiStore – E-commerce Website</h4>
+                            <p class="timeline-text">Spiritual product storefront with category filters, search UI, and Tailwind CSS styling.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">EduWeb – Online Learning Platform</h4>
+                            <p class="timeline-text">Educational platform with course exploration, login functionality, and dark/light mode toggle.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">FlavorFinds – Food Ordering Platform</h4>
+                            <p class="timeline-text">Responsive UI with Tailwind CSS, animated sections, and dark/light mode.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">CHIPS Store – Product Showcase</h4>
+                            <p class="timeline-text">Animated product carousel with Swiper.js and responsive CSS transitions.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="ribbon-outline"></ion-icon></div>
+                        <h3 class="h3">Certifications</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">UI/UX Portfolio Basics - PW Skills</h4>
+                            <span>May 2025</span>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Hackathon Participant - Brewing Codes 3.0</h4>
+                            <span>March 2025</span>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">UI/UX with Figma - PW Skills</h4>
+                            <span>March 2025</span>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">National Space Day Quiz - ISRO</h4>
+                            <span>August 2024</span>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="heart-outline"></ion-icon></div>
+                        <h3 class="h3">Hobbies & Interests</h3>
+                    </div>
+
+                    <div class="content-card" style="padding: 20px;">
+                        <ul class="hobbies-list" style="color: var(--light-gray); padding-left: 20px; font-size: var(--fs6);">
+                            <li style="margin-bottom: 8px;">Participating in coding competitions</li>
+                            <li style="margin-bottom: 8px;">Mentoring and supporting juniors</li>
+                            <li style="margin-bottom: 8px;">Exploring emerging web technologies</li>
+                            <li style="margin-bottom: 8px;">Playing logic games and solving puzzles</li>
+                            <li>Enrolling in online courses</li>
+                        </ul>
+                    </div>
+                </section>
+            </article>
+
+            <article class="contact " data-page="contact">
+                <header>
+                    <h2 class="h2 article-title">Contact</h2>
+                </header>
+
+                <section class="mapbox" data-mapbox>
+                    <figure>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14011.265495676244!2d77.38985960000001!3d28.60528505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1747420275336!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </figure>
+                </section>
+
+                <section class="contact-form">
+                    <h3 class="h3 form-title">Contact Form</h3>
+
+                    <form action="#" class="form" data-form>
+                        <div class="input-wrapper">
+                            <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+                            <input type="email" name="email" class="form-input" placeholder="Email Address" required data-form-input>
+                        </div>
+
+                        <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input=""></textarea>
+
+                        <button class="form-btn" type="submit" disabled data-form-btn>
+                            <ion-icon name="paper-plane"></ion-icon>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </section>
+            </article>
+        </div>
+    </main>
+    <div style="color:#1d1e22;">Copyright (c) 2025 by アユシュ・シャルマ (命)</div>
+    <script src="main.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
